@@ -29,13 +29,13 @@
 # Запуск API тестов
 
 ```bash
-pytest tests/api
+pytest api
 ```
 
 С генерацией Allure результатов:
 
 ```bash
-pytest tests/api --alluredir=allure-results
+pytest api --alluredir=allure-results
 ```
 
 ---
@@ -43,13 +43,13 @@ pytest tests/api --alluredir=allure-results
 # Запуск UI тестов
 
 ```bash
-pytest tests/ui
+pytest ui
 ```
 
 С генерацией Allure результатов:
 
 ```bash
-pytest tests/ui --alluredir=allure-results
+pytest ui --alluredir=allure-results
 ```
 
 ---
@@ -172,12 +172,12 @@ https://www.bookvoed.ru
 
 ## API Pipeline
 ```bash
-pytest tests/api --alluredir=allure-results
+pytest api --alluredir=allure-results
 ```
 
 ## UI Pipeline
 ```bash
-pytest tests/ui --alluredir=allure-results
+pytest ui --alluredir=allure-results
 ```
 
 ---
