@@ -7,9 +7,11 @@ requires-python = ">=3.11"
 dependencies = [
     "allure-pytest==2.15.3",
     "allure-python-commons==2.15.3",
+    "appium-python-client==4.0.0",
     "faker==40.1.2",
     "jsonschema>=4.26.0",
     "pydantic>=2.13.4",
+    "pydantic-settings>=2.14.1",
     "pytest==8.4.2",
     "python-dotenv==1.2.2",
     "requests>=2.34.2",
